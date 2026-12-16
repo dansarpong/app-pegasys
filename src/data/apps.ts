@@ -63,6 +63,7 @@ export const apps: AppDefinition[] = [
     { id: 'aomei', name: 'AOMEI Partition Assistant', category: 'Utilities', wingetId: 'AOMEI.PartitionAssistant', website: 'aomeitech.com/aomei-partition-assistant.html' },
     { id: 'ditto', name: 'Ditto', category: 'Utilities', wingetId: 'Ditto.Ditto', website: 'ditto-cp.sourceforge.io' },
 
+    { id: 'klakk', name: 'Klakk - 3-day trial', category: 'Utilities', manualUrl: 'https://tryklakk.com/en/windows/', website: 'tryklakk.com' },
     { id: 'icloud', name: 'iCloud', category: 'Utitlities', manualUrl: 'https://www.microsoft.com/store/apps/9PKTQ5699M62', website: 'icloud.com' },
     
     // Documents
